@@ -1,0 +1,23 @@
+{
+  "name": "taobao-electron-mcp",
+  "version": "1.0.0",
+  "description": "Standard Stdio MCP server for Taobao Desktop (Electron) with on-demand CDP auto-launch",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "taobao-electron-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "playwright-core": "^1.52.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}
